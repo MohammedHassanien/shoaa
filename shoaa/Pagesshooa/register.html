@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/imgs/logo.jpg">
+<title>إنشاء حساب | شعاع</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+<div class="auth">
+  <div class="auth-form">
+    <a class="brand" href="/"><img src="imgs/logo.jpg" alt="">شعاع</a>
+    <h1>إنشاء حساب جديد</h1>
+    <p class="sub">اختر نوع الحساب وأكمل بياناتك.</p>
+    <form id="form" novalidate>
+      <div class="seg" role="radiogroup" aria-label="نوع الحساب">
+        <label style="margin:0"><input type="radio" name="role" value="student" checked><span>طالب</span></label>
+        <label style="margin:0"><input type="radio" name="role" value="teacher"><span>معلم</span></label>
+      </div>
+      <label for="name">الاسم بالكامل</label>
+      <input id="name" autocomplete="name" required>
+      <label for="email">البريد الإلكتروني</label>
+      <input id="email" type="email" autocomplete="email" required>
+        <label for="phone">رقم الهاتف</label>
+      <input id="phone" type="text" autocomplete="phone" required>
+      <label for="password">كلمة المرور (8 أحرف على الأقل)</label>
+      <input id="password" type="password" minlength="8" autocomplete="new-password" required>
+      <div id="gradeBox">
+        <label for="grade">المرحلة الدراسية</label>
+        <select id="grade"><option value="prep">الإعدادية</option><option value="secondary">الثانوية</option></select>
+      </div>
+      <div id="msg" class="msg" role="alert"></div>
+      <button class="btn btn-blue" type="submit">إنشاء الحساب</button>
+    </form>
+    <p class="alt">لديك حساب؟ <a href="login.html">سجّل الدخول</a></p>
+  </div>
+  <div class="auth-side" style="--img:url(imgs/teacher.jpg)"><p>انضم إلى آلاف الطلاب والمعلمين على شعاع.</p></div>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
